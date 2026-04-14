@@ -1,0 +1,25 @@
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Dependencies
+venv/
+.venv/
+.env/
+
+# Coverage
+.coverage
+htmlcov/
+coverage/
+```
